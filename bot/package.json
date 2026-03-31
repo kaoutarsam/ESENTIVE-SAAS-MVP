@@ -1,0 +1,11 @@
+{
+  "name": "esentive-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "botbuilder": "^4.20.0",
+    "dotenv": "^16.3.1",
+    "restify": "^11.1.0"
+  }
+}
